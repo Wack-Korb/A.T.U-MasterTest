@@ -1,0 +1,95 @@
+/* Corporate Design: Schwarz, Gold, Anthrazit. Farben zentral hier und in .streamlit/config.toml */
+:root {
+  --gold: #C9A45C;
+  --gold-hell: #E2C68A;
+  --anthrazit: #2B2B2B;
+  --anthrazit-dunkel: #1A1A1A;
+  --linie: #3A3A3A;
+  --text: #F2F2F2;
+  --text-leise: #A8A8A8;
+}
+
+/* Überschriften in Gold */
+h1, h2, h3, h4,
+[data-testid="stMarkdownContainer"] h1,
+[data-testid="stMarkdownContainer"] h2,
+[data-testid="stMarkdownContainer"] h3 {
+  color: var(--gold) !important;
+  letter-spacing: 0.02em;
+}
+h1 { font-weight: 700; border-bottom: 1px solid var(--linie); padding-bottom: .4rem; }
+
+/* Seitenleiste */
+[data-testid="stSidebar"] {
+  background: var(--anthrazit-dunkel);
+  border-right: 1px solid var(--linie);
+}
+[data-testid="stSidebarNav"] a[aria-current="page"] span,
+[data-testid="stSidebarNavLink"][aria-current="page"] span {
+  color: var(--gold) !important;
+  font-weight: 600;
+}
+
+/* Kennzahlen-Kacheln */
+[data-testid="stMetric"] {
+  background: var(--anthrazit);
+  border: 1px solid var(--linie);
+  border-left: 4px solid var(--gold);
+  border-radius: 10px;
+  padding: 14px 18px;
+}
+[data-testid="stMetricLabel"] p {
+  color: var(--text-leise) !important;
+  text-transform: uppercase;
+  font-size: .78rem !important;
+  letter-spacing: .06em;
+}
+[data-testid="stMetricValue"] { color: var(--text); font-weight: 700; }
+
+/* Tabs */
+.stTabs [data-baseweb="tab-list"] { gap: 6px; border-bottom: 1px solid var(--linie); }
+.stTabs [data-baseweb="tab"] {
+  background: var(--anthrazit);
+  border-radius: 8px 8px 0 0;
+  padding: 8px 16px;
+}
+.stTabs [aria-selected="true"] { color: var(--gold) !important; }
+.stTabs [data-baseweb="tab-highlight"] { background-color: var(--gold); }
+
+/* Buttons: primär = Gold mit schwarzer Schrift */
+.stButton button[kind="primary"],
+.stDownloadButton button[kind="primary"],
+[data-testid="stFormSubmitButton"] button[kind="primaryFormSubmit"] {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: #000;
+  font-weight: 600;
+}
+.stButton button[kind="primary"]:hover,
+.stDownloadButton button[kind="primary"]:hover {
+  background: var(--gold-hell);
+  border-color: var(--gold-hell);
+  color: #000;
+}
+.stButton button[kind="secondary"],
+.stDownloadButton button[kind="secondary"] {
+  border-color: var(--linie);
+}
+.stButton button[kind="secondary"]:hover,
+.stDownloadButton button[kind="secondary"]:hover {
+  border-color: var(--gold);
+  color: var(--gold);
+}
+
+/* Container / Expander */
+[data-testid="stExpander"] details {
+  background: var(--anthrazit-dunkel);
+  border: 1px solid var(--linie);
+  border-radius: 10px;
+}
+[data-testid="stVerticalBlockBorderWrapper"] { border-color: var(--linie) !important; }
+
+/* kleine Info-Zeile unter Überschriften */
+.untertitel { color: var(--text-leise); margin-top: -0.6rem; margin-bottom: 1rem; }
+.marke { color: var(--gold); font-weight: 700; letter-spacing: .12em; font-size: .8rem; }
+.login-abstand { height: 12vh; }

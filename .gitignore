@@ -1,0 +1,20 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Daten (Kundendaten nie einchecken)
+daten/
+*.xlsx
+*.xlsm
+*.xls
+*.csv
+*.sqlite
+*.db
+# Ausnahme: öffentliche Geodaten für die Karte (keine Kundendaten)
+!assets/geo/*.csv
+
+# Geheimnisse
+.streamlit/secrets.toml
+.env

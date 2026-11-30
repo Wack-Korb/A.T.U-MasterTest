@@ -1,0 +1,12 @@
+# Einstellungen der App. Pfade sind relativ zum Projektordner oder absolut.
+
+# Ordner, in dem die wöchentlichen ATU-Dateien (.csv) abgelegt werden.
+# Beispiel für das Netzlaufwerk: 'T:\Consumer\ATU\ATU Daten\04Verkaufsbeauskunftung'
+import_ordner = "daten/eingang"
+
+# Speicherort der Datenbank-Datei
+db_pfad = "daten/atu.sqlite"
+
+# Zeitpunkt der automatischen Ordnerprüfung (0 = Montag ... 6 = Sonntag)
+pruef_wochentag = 0
+pruef_uhrzeit = "10:00"
